@@ -11,7 +11,7 @@ The following fields are available in the settings file:
 
 ## Mod settings
 
-THis explains the format used to define the settings for a single mod. The following fields are available: (The fields marked wirh a * are required)
+This explains the format used to define the settings for a single mod. The following fields are available: (The fields marked wirh a * are required)
 
 - ``provider``*: The git provider of the repository. This can be either ``github``, ``forgejo`` or ``codeberg``.
 - ``repo``*: The name of the repository. Format: ``owner/repo``.
